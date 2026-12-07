@@ -1,0 +1,58 @@
+{
+    "/games": {
+        "get": {
+            "data": [
+                {
+                    "id": 1,
+                    "icon": "img/icons/isaac.png",
+                    "name": "The Binding of Isaac",
+                    "year": 2011,
+                    "developer": "Edmund McMillen"
+                },
+                {
+                    "id": 2,
+                    "icon": "img/icons/gungeon.png",
+                    "name": "Enter the Gungeon",
+                    "year": 2017,
+                    "developer": "Dodge Roll"
+                },
+                {
+                    "id": 3,
+                    "icon": "img/icons/deadcells.png",
+                    "name": "Dead Cells",
+                    "year": 2018,
+                    "developer": "Motion Twin"
+                },
+                {
+                    "id": 4,
+                    "icon": "img/icons/riskofrain.png",
+                    "name": "Risk of Rain 2",
+                    "year": 2019,
+                    "developer": "Hopoo Games"
+                },
+                {
+                    "id": 5,
+                    "icon": "img/icons/noita.png",
+                    "name": "Noita",
+                    "year": 2019,
+                    "developer": "Nolla Games"
+                },
+                {
+                    "id": 6,
+                    "icon": "img/icons/hades.png",
+                    "name": "Hades",
+                    "year": 2020,
+                    "developer": "Supergiant Games"
+                }
+            ]
+        }
+    },
+
+    "/register": {
+        "post": {
+            "data": {
+                "message": "Данные формы успешно отправлены. Серверная обработка не выполняется."
+            }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Roguelike — Игры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page">
+    <header class="header">
+        <a class="header__reg-btn" href="login.html">
+            Регистрация
+        </a>
+
+        <h1 class="header__title">Популярные рогалики</h1>
+
+        <nav class="nav">
+            <a class="nav__link" href="index.html">Главная</a> |
+            <a class="nav__link" href="games.html">Игры</a> |
+            <a class="nav__link" href="about.html">О жанре</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <h2>Таблица игр</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Иконка</th>
+                    <th>Название</th>
+                    <th>Год</th>
+                    <th>Разработчик</th>
+                </tr>
+            </thead>
+
+            <tbody id="gamesTableBody">
+                <tr>
+                    <td colspan="4">
+                        Загрузка списка игр...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p
+            class="games-status"
+            id="gamesStatus"
+            role="status"
+            aria-live="polite"
+        >
+            Выполняется загрузка данных...
+        </p>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Лабораторная работа №5</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
